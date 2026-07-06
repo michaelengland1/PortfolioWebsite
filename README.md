@@ -17,7 +17,5 @@ This project is set up to be used as a standalone repository or added into a lar
 From the Master Dashboard repository, run:
 
 ```bash
-git submodule add <your-repo-url> portfolio
+git submodule add https://github.com/michaelengland1/PortfolioWebsite.git portfolio
 ```
-
-Replace `<your-repo-url>` with the Git URL for this repository after you push it to GitHub or another Git host.
